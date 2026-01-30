@@ -20,26 +20,15 @@
 Feature: Title of your feature
   I want to use this template for my feature file
 
-Background:
-	Given: The user must be in chrome Broswer
-	
-   @tag1
-  Scenario: Login Validation
-    Given the user is in signup page
-    And User has entered the resgriration feilds
-    And user checks captcha
-    And user clicks on continue
-    And user enter the password
-    And user clicks on Signup
-    Then user sees My Account
-    
-  @tag2
-  Scenario Outline: Title of your scenario outline
-    Given I want to write a step with <name>
-    When I check for the <value> in step
-    Then I verify the <status> in step
+  Background:
+    Given User is on signup page
 
-    Examples: 
-      | name  | value | status  |
-      | name1 |     5 | success |
-      | name2 |     7 | Fail    |
+  @tag1
+  Scenario: Login Validation
+    Given User has entered registration fields
+    And user checks captcha
+    And user clicks continue
+    And user enters password
+    And user clicks Signup
+    Then user sees My Account
+ 
